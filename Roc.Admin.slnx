@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Roc.Admin.Application/Roc.Admin.Application.csproj" />
+  <Project Path="Roc.Admin.Domain/Roc.Admin.Domain.csproj" />
+  <Project Path="Roc.Admin.Infrastructure/Roc.Admin.Infrastructure.csproj" />
+  <Project Path="Roc.Admin.WebApi/Roc.Admin.WebApi.csproj" />
+</Solution>

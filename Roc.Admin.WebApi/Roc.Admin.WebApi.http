@@ -1,0 +1,6 @@
+@Roc.Admin.WebApi_HostAddress = http://localhost:8100
+
+GET {{Roc.Admin.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
